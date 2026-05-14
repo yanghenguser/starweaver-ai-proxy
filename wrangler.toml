@@ -1,0 +1,7 @@
+name = "starweaver-ai-proxy"
+main = "src/lib.rs"
+compatibility_date = "2026-05-14"
+workers_dev = true
+
+[vars]
+RATE_LIMIT_PER_MIN = "30"
